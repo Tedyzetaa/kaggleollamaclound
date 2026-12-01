@@ -1,0 +1,36 @@
+# Credenciais e chaves sensíveis (NUNCA subir para o GitHub)
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Pastas temporárias geradas pelo Kaggle Ollama Launcher
+kaggle_kernel_build/
+kaggle_output/
+*.log
+
+# Ambientes virtuais Python
+venv/
+.venv/
+env/
+ENV/
+
+# Cache e arquivos compilados Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Empacotamento (PyInstaller / Inno Setup)
+build/
+dist/
+*.spec
+Output/
+
+# IDEs e Sistema Operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
